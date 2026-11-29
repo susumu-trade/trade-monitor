@@ -1031,7 +1031,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-11-30T08:30:48.775600+09:00",
+  "cache_at": "2026-11-30T08:42:55.183050+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -1051,8 +1051,16 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "oilsetforfirstmonthlydropsincejuneasglobalsupplyrises",
+  "cpideutschebörsesecureseuclearancefor59billionallfundsdeal",
+  "germanysgasstorageisjust565fullasnewsupplydealstretchesto2044",
+  "7opecnationsskiptomentionany2027quotasaftermeetingdailysabah",
+  "morningrecapnovember302026",
+  "trumpwantstoputanendtoopecsinfluenceontheoilmarket",
+  "liverpoolheldbyevertonbrightonloseathomebournemouthwinagain",
+  "brentcrudeprice9544opecsettoholdq12027output",
+  "protestsexplodeasfirecrackersthrownatpoliceampmaskedyobsstormbanksasthousandstaketostreetsinalbania",
   "asianstockssettogainwithaireboundinfocusmarketswrap",
+  "oilsetforfirstmonthlydropsincejuneasglobalsupplyrises",
   "hongkongsbearturnleavesmegastocklistingsunderwater",
   "steadyusjobgrowthsettokeepthefedsfocusoninflation",
   "xispolitburopurgeismorethanpolitical",
@@ -1072,12 +1080,12 @@
   "huangsnvidiacomebacktourtakeshimtoahostilecongress",
   "spanishrightwingblocsettowinmajorityingeneralelection",
   "ustotightencontrolsifchipsreachedchinahassettsays",
-  "amazonanglestotakeonnvidiawithitsownaichipbusiness",
   "merzwelcomeseudelayonstricterco2rulesforpluginhybrids",
+  "amazonanglestotakeonnvidiawithitsownaichipbusiness",
   "swissvotersbackeasierarmsexportsinlatestneutralityshift",
+  "eisenkotandnetanyahuholdtalksascoalitiondeadlinenears",
   "optionsshowskepticisminworldsbeststockmarketthismonth",
   "louisvuittonsaidtoplanchinachiefchangeaftersalesplunge",
-  "eisenkotandnetanyahuholdtalksascoalitiondeadlinenears",
   "turkeyreportedlyextendsiraniangasimportdealto2032asussqueezestehran",
   "koreanstocks116rungiveswaytoabustwithfewparallels",
   "australiashomeauctionclearanceratedropstosixyearlow",
@@ -1118,18 +1126,12 @@
   "fxoptionexpiriesfor27november10amnewyorkcut",
   "reminderwallstreetisbacktodaybutwilldipbuyershavethelastlaugh",
   "goldbeginstofinditsfeetagainbutarebuyersoutofthewoodsyet",
-  "cpideutschebörsesecureseuclearancefor59billionallfundsdeal",
   "americansaredownontheeconomyandconcernedaboutcostspollsabcnews",
-  "trumpwantstoputanendtoopecsinfluenceontheoilmarket",
   "opeclikelytoholdoiloutputtargetsforatleastq12027reuterssourcessay",
   "opecdelaysreviewofmembersoiloutputcapacitydefers2027quotadecisiontojune",
-  "germanysgasstorageisjust565fullasnewsupplydealstretchesto2044",
   "aistockroutsendsnasdaqtumbling10inaweeknvidiaplunges23",
   "myanmarmilitarystrikeskilldozensinrakhineandkayahstatesresidentssayasianews",
   "indonesiannickelbosspossiblyinvolvedintreasonagainstprabowosgovernmentofficialsays",
-  "brentcrudeprice9544opecsettoholdq12027output",
-  "protestsexplodeasfirecrackersthrownatpoliceampmaskedyobsstormbanksasthousandstaketostreetsinalbania",
-  "liverpoolheldbyevertonbrightonloseathomebournemouthwinagain",
   "spainspmsanchezconcedesdefeatinelectionefereports",
   "watchrwandaplansmotorsportacademybetsonf1forjobs",
   "eurusdforecastecbrateoutlookanddollarweakness",
@@ -1548,8 +1550,6 @@
   "hsbcflags3400asgoldsnextbigtestandsaysitistooearlytocallabottom",
   "pbocisexpectedtosettheusdcnyreferencerateat66604reutersestimate",
   "australias12investmentsurgethebiggestsince2011keepsrbahikeriskaliveciti",
-  "ocbcseestheindianrupeestrengtheningto9210perdollarbyend",
-  "policeuseteargastodispersefreshbangladeshgarmentworkerprotests",
-  "usqatartohelpvenezuelaclearregionaldevelopmentbankarrearssourcessay"
+  "ocbcseestheindianrupeestrengtheningto9210perdollarbyend"
  ]
 }
