@@ -1010,7 +1010,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-07T09:10:15.904365+09:00",
+  "cache_at": "2026-12-07T09:18:20.028941+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -1030,20 +1030,21 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "hugecarbombwasusedinpakistangoldmineattackregionalministersays",
-  "iranwarupendsieasoilmarketoutlookasglobalsupplyanddemandtocontractin2026",
+  "ukwatchdogstosetoutrulesfortokenisedmarketsby2028",
   "nsaisweighingrestrictionsonaipoweredcryptographywork",
+  "iranwarupendsieasoilmarketoutlookasglobalsupplyanddemandtocontractin2026",
+  "hugecarbombwasusedinpakistangoldmineattackregionalministersays",
   "howtheiranwarispermanentlyreshapingglobalenergymarkets",
+  "fiveusstockexchangesplananightshiftstartingdecember6",
   "nsaweighssecurityclearancesforaiencryptionresearchsourcessay",
   "uaecrudeoutputfallsbymorethanhalfashormuzclosureforcesshutins",
-  "exclusivecarneyplanstoattendmodirallyintorontosourcessay",
-  "teslaseuropeancomebackisinfullswingbuttheresacatch",
   "saudiarabiaskyscraperhitbyiranbackedhouthisdrone",
   "bankofjapantellsjapangovernmentitplanstoraiserateto15nextweekkyodo",
   "thefetheexecutionofnidalhasanareuterseyewitnessaccount",
   "howanomanismugglerscovebecamefrontlineiniranswaronshipping",
   "chinafireswatercannonatphilippinevesselinsouthchinaseaasianews",
   "kazakhstansoiloutputplummetsafterdroneattacksforcedexportingterminalclosuresourcessay",
+  "exclusivecarneyplanstoattendmodirallyintorontosourcessay",
   "openaianthropicspeedupeffortstopreventcryptographyattacksdigitalnews",
   "oiltouchestwoweekhighafterdroneattackonuaenuclearpowerplant",
   "northkoreasayschinasummitconcludesmostsignificantyearinbilateraltiesasianews",
@@ -1052,8 +1053,8 @@
   "sandiskstock102solidigmscraps45bnandplant",
   "offshoreyuantradersboosthedgesasrallyfacesreversalrisk",
   "fedbankofcanadatokickoffyearendroundofratehikes",
-  "macrohedgefundsjustcouldntresisttheaistockboom",
   "wallstreetsnewtradingdaybeginsmondaymorninginasia",
+  "macrohedgefundsjustcouldntresisttheaistockboom",
   "copperminesarentjustforcopperanymore",
   "asiastocksmaytrackuspeersloweronaiworriesmarketswrap",
   "cleantechbetsbackfireasinvestorsnavigateairecalibration",
@@ -1066,7 +1067,6 @@
   "ukhomebuilderselloffnetsshortsellers192millioninaweek",
   "standardcharteredsufferswidespreaddigitalbankingoutage",
   "trumpdemandsgiantfedratecutdaysbeforeanexpectedhike",
-  "irantolosealloilrevenuebyendofyearciachiefsays",
   "skhynixheadsforthetopofrivalkioxiasshareholderlist",
   "elonmusksrobotarmywouldbehismostambitiousplanyetandmaybehisbiggestmistake",
   "thepentagonneedsanother45billiontoreplenishitsammunitionstocks",
@@ -1082,6 +1082,7 @@
   "southafricastransnetdeclaresforcemajeureaftercyberattack",
   "adaniportswinsapprovaltobuyshippingterminalnearmumbai",
   "peterthielsfirmboostsvistaenergystakeby585elpaísreports",
+  "irantolosealloilrevenuebyendofyearciachiefsays",
   "anthropicopenaivowtospeedupencryptionshiftoncyberrisk",
   "emergingmarketinvestorsaregettinglessafraidofthedollar",
   "realyieldsexplained5thingstoknowabouttipsandtheratebofasayspopsbubbles",
@@ -1109,11 +1110,11 @@
   "thenasdaqcompositeandnasdaq100arepushinglowerintosupportwhatlevelsarekeyandwhy",
   "usdecemberumichprelimconsumersentiment557vs530expected",
   "bitcoincontinuestofindsupportnearthe50klevelwhatdoesthatmeanforyouasatrader",
+  "teslaseuropeancomebackisinfullswingbuttheresacatch",
   "nvidiasharestumbleonareporttheywilldelay10",
   "theemperoriswearingnoclothes",
   "canadaemploymentchangefornovember239kvs20kestimate",
   "usnovembernonfarmpayrolls",
-  "fiveusstockexchangesplananightshiftstartingdecember6",
   "chinastopfundmanagerspivotbeyondaiafterpainfulreversal",
   "watchinvestorslookbeyondaistocksfor2027",
   "watchadventcalendarshavebecomeaholidaygoldmine",
@@ -1528,7 +1529,6 @@
   "skhynixdrops45billionnewyorkchipfactorysourcessay",
   "anthropicjoinsnasdaq100addingnewtestforaistocks",
   "goldpricetodaydec42026spotreboundsto3711asuspayrollsfall",
-  "anthropicapplejoincalltooverhaulencryptiononairisk",
-  "silverpricetodaydec32026spotjumps37to46india170agram"
+  "anthropicapplejoincalltooverhaulencryptiononairisk"
  ]
 }
