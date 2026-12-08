@@ -678,7 +678,7 @@
     "country": "USD",
     "date": "2026-12-09T10:30:00-05:00",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "1.5M",
     "previous": "3.3M"
    },
    {
@@ -1026,7 +1026,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-09T03:33:41.350916+09:00",
+  "cache_at": "2026-12-09T03:45:48.716993+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -1046,9 +1046,10 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "oilpricesriseashormuzshippingriskoutweighssurplusconcern",
+  "oilpricesholdneartwoweeklowaseconomicworriesweigh",
   "iranwarupendsieasoilmarketoutlookasglobalsupplyanddemandtocontractin2026",
   "russiasseaborneoilexportssettoriseasdroneattackscurbrefining",
+  "oilpricesriseashormuzshippingriskoutweighssurplusconcern",
   "commentarynewisraelileadershipmaytemperiranwarnotitspath",
   "oilpricesriseforafifthdayonsupplyconcernsamidchokepointthreats",
   "breakingviewscommentaryeupicksoddtimetorolldiceongassupply",
@@ -1071,9 +1072,9 @@
   "oilpricesfallnearly2amidconflictingsupplyoutlooks",
   "eupicksoddtimetorolldiceongassupply",
   "euproposesbanoncryptoexchangekucoininrussiasanctionspackage",
-  "wallstreetdropsasaigrowthworriesmountteslatumbles",
   "fiveusstateleaderswanttodelayanthropicsindexentrycitingspacexvolatilityreutersexclusive",
   "dollareasesafterrecentgainsaheadofpossibleusratehike",
+  "wallstreetdropsasaigrowthworriesmountteslatumbles",
   "ukcannotinterveneinvenezuelaseffortstorecovergoldatbankofengland",
   "whentheaitradecooleddemwithitsdividendscreenheldupbetter",
   "volkswagenboardsplitoverusingchinesesoftwareineuropesourcessayreutersexclusive",
@@ -1083,10 +1084,10 @@
   "quoblyraises25meyesusandeuropeanlistingsby2030",
   "goldsteadyasmarketsawaitfeddecision",
   "oilextendsdeclineassurplusconcernoutweighshormuzshippingriskmoneynews",
-  "chinaapprovesfirstusgalliumshipmentsince2023sourcessaychinanews",
   "saudipipelineshutdowncouldwipeout4ofworldoilsupply",
   "globalgoldeasesfromtwoweekhighaheadoffeddecisionhttpswwwbusinesstimes",
   "amazonmicrosoftorderedtocomplywitheusbigtechgatekeeperrules",
+  "chinaapprovesfirstusgalliumshipmentsince2023sourcessaychinanews",
   "iransaysfouroiltankershitminescaughtfireinstraitofhormuzasianews",
   "oilextendsdeclineassurplusconcernoutweighshormuzshippingrisk",
   "bangladeshsforexreservesriseto3411billion",
@@ -1096,7 +1097,6 @@
   "oilslipsinchoppysessiononmixedsupplyoutlook",
   "europeanbuyersholdtalkstoshipcanadianlngviapanamacanaltodiversifysupply",
   "rupeedrawssupportfromloweroilsofterdollartraderstrackinflows",
-  "oilpriceswingsaround90ashormuztankerfirestestsupplyoutlook",
   "thepopularstocksthatarentworthinvestinginandtheonesthatare",
   "indiansharesseenhigherasoilslidesfedinfocus",
   "disturbinggoprofootagebuffalomassshooterfilmedashekilled10peopleinsupermarkettobeplayedfor1sttime",
@@ -1127,9 +1127,9 @@
   "chinascheapmoneypromptsmininggiantfortescuetosellbond",
   "watchbigtakehowbadwasthejobsreportreally",
   "bitcoinbustisasideshowtowallstreetsnewcasinoeconomy",
-  "goldpricesrecoveraftertechnologystockselloff",
   "chinacopperspreadflaresagaininwarningoftightmarket",
   "bofasaysbuydollardipsasfxpositioningremainslight",
+  "wallstreetopenshigherendingtwodayselloff",
   "priceshockisboonforoilstockscurseforrenewables",
   "modernisingukfinancialmarketsfromexperimentationtoadoptionspeechbyandrewbailey",
   "nvidiaandotheraistocksdragwallstreetlowerasteslatumbles10",
@@ -1153,7 +1153,7 @@
   "novemberoutflowsendbuyingstreak",
   "useasesaccesstoprivatemarketsinretirementplans1",
   "commoditywrapoilttfgasplatinumcocoa08122026",
-  "wallstreetopenshigherendingtwodayselloff",
+  "goldpricesrecoveraftertechnologystockselloff",
   "ciccaftertheyieldcurveinversion",
   "lngsupplycutfurtheraftercyclonehitsaustralianplants",
   "europeshiftsdirectioningasreservesstrategylngbecomesalifelinearetheworriesover",
@@ -1186,11 +1186,12 @@
   "fxoptionexpiriesfor8december10amnewyorkcut",
   "usfuturesfindsomereliefastechstockslooktopickthemselvesup",
   "fxchartofthedayaudusdsinkstooneyearlowsasrbagivesbuyerslittletoworkwith",
+  "oilpriceswingsaround90ashormuztankerfirestestsupplyoutlook",
+  "stockbouncefadesasnvidiawaversjpmorgandipsmarketswrap",
+  "teslaspacexdealunravelsinmatterofdaysoverpricedisputes",
   "commentaryaimeetsitsmatchtherisingcostofmoney",
   "exclusivevolkswagenboardsplitoverusingchinesesoftwareineuropesourcessay",
   "singaporesdayonejoinsportugalsdatacentreboomwith69bprojectmoneynews",
-  "stockbouncefadesasnvidiawaversjpmorgandipsmarketswrap",
-  "teslaspacexdealunravelsinmatterofdaysoverpricedisputes",
   "europegasolinemarginturnsnegativesqueezingrefinerprofits",
   "blueoriginsaysfirstoutsidefundraisingtops10billionat140billionvaluation",
   "iransaysfouroiltankershitminescaughtfireinstraitofhormuz",
@@ -1544,7 +1545,6 @@
   "bankofjapantellsjapangovernmentitplanstoraiserateto15nextweekkyodo",
   "aichatbotshaveaknackformakinginvestorsmorelikebogleheads",
   "moorethreadssharesriseaslockupof12billionipoexpires",
-  "turkeysayscop31climatesummittofocusoncleanenergyshift",
-  "10billionhealthcareinvestmentfirmrtwexpandstoabudhabi"
+  "turkeysayscop31climatesummittofocusoncleanenergyshift"
  ]
 }
