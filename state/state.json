@@ -1246,7 +1246,7 @@
     "previous": "-0.3%"
    }
   ],
-  "cache_at": "2026-12-13T18:34:40.018246+09:00",
+  "cache_at": "2026-12-13T18:46:44.451244+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -1266,32 +1266,33 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
+  "blastsatserbianexplosivesplantkill11injuremorethan1700",
   "serbiaseekscauseofblastsatexplosivesplantasresidentssiftrubble",
   "keydevelopmentsintheoilsectorin2026",
-  "yemenshouthisclaimattacksonjeddahportsaudioilpipeline",
   "tatumtoserveasinterimwnbacommissioner",
   "catalanseparatistpuigdemontreturnsfromexilevowstoreviveindependencedrive",
   "uaecrudeoutputnearsrecordfollowingopecexitsourcessay",
-  "commentaryisraelsshakeupjunkbondjittersandhigherforlongerfedthefinancialweekinfivecharts",
+  "yemenshouthisclaimattacksonjeddahportsaudioilpipeline",
   "chinaboostsgoldreservesthegrowingroleofcentralbanks",
   "mortgageratesforecastanalystsmakebiggest2027upwardrevisionin3years",
   "internationalpresssurprisedbyvietnamsdefenseproductioncapabilities",
   "iransgasgapiscuttingpowertoitsownoilcompanyandstateofficeswhileitscrudesitsunsoldhowlongcanitlast",
+  "commentaryisraelsshakeupjunkbondjittersandhigherforlongerfedthefinancialweekinfivecharts",
   "bosshuangneverreallyleftreportsaysalicehuangstayeddeeplyinvolvedinmegaspeed",
-  "blastsatserbianexplosivesplantkill11injuremorethan1700",
   "netflixsreportedworldcupdeallatesttestofsportsloveaffairwithstreaming",
   "ukatomicenergyauthorityhitbycyberincident",
   "intermilandefenderbissecksuffersminorinjuriesinroadaccidentreport",
   "silverpricetodaydec122026spotat4375anounce",
   "europesturbulentweekinpowermarketsisawarningforwinter",
   "plungingbankstocksareadangeroussignformarketandeconomy",
-  "aibustthreatgetsxisattentionaschinafacesoffagainstus",
   "aiboomsbiggestleveragedetfbetendsincrashandreckoning",
   "indias814billioncomebackfacesatestbeyondaiin2027",
   "ecbboebojratehikestocompleteg7sweepinfinaleof2026",
   "kingdomholdinginpacttobuyriyadbankstakefromwealthfund",
-  "watchnasdaqceopushesforglobalefforttofightfraud",
+  "aibustthreatgetsxisattentionaschinafacesoffagainstus",
+  "watchtrumpximeetingsettodominatemiamig20summit",
   "nvidias952billionrallyfadesasmarketsturn",
+  "watchnasdaqceopushesforglobalefforttofightfraud",
   "chartingtheglobaleconomyfedsignalsmoreratehikesin2027",
   "trumpsignstemporaryspendingbilltoavertgovernmentshutdown",
   "watchthecompaniespoisedtostandoutin2027",
@@ -1302,6 +1303,7 @@
   "watchwhyamericasbiggestlawfirmskeepcollapsing",
   "luigimangionedeserveslifetermforceoassassinationussays",
   "hargreavesgetshackedandaiwobblescontinue",
+  "peruendsinformalminerspermitwithoneyeargraceperiod",
   "carneysgovernmentbuysitselftimewithstellantisdeal",
   "evsarenolongerdrivingbatteryinnovationhereswhatis",
   "chinawarnsusautomakersincludinggmoverproposedcarban",
@@ -1311,7 +1313,6 @@
   "pmcarneyannouncesconclusionofcanadaindiatradenegotiations",
   "canadaindianegotiatetradeagreementasnarendramodivisitsottawa",
   "tdsurveyrevealschangesincanadianholidayspendinghabits",
-  "peruendsinformalminerspermitwithoneyeargraceperiod",
   "investingliveamericasfxnewswrap11decitsawrapfedtalkshikesasoilslides6",
   "nasdaqreboundsbutusstocksfallfortheweek",
   "whatsontapnextweekusretailsalesandthreebigcentralbankdecisions",
@@ -1764,7 +1765,6 @@
   "oilpriceslittlechangedasoversupplyfearspersist",
   "ushousepassesbanongovernmentofficialsbuyingstocks",
   "indonesiastrengthensstockmarketlawenforcementordersviolatorstoreturnillicitgainsregulatorsays",
-  "chinareaffirmspledgestocutratesmaintainfiscaldeficit",
-  "somuchfortryingtoinfluencethefed"
+  "chinareaffirmspledgestocutratesmaintainfiscaldeficit"
  ]
 }
