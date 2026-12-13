@@ -1246,7 +1246,7 @@
     "previous": "-0.3%"
    }
   ],
-  "cache_at": "2026-12-14T07:03:31.955445+09:00",
+  "cache_at": "2026-12-14T07:15:37.890504+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -1266,17 +1266,16 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "aiweeklynvidiasbruisingweekencryptionwarningsinthespotlight",
   "blastsatserbianexplosivesplantkill11injuremorethan1700",
+  "dubairulersaysheapprovedrecord110billionbudgetfor20272029",
   "debtclimatechangeaiandwarnewdriversofchangeintheglobaleconomy",
   "gassupplycuttoiranslargestshoppingmallamidshortages",
   "goldpriceoutlook2027cancentralbankdemandfuelanotherrally",
   "ukrainescounteroffensivesbluntrussiangainsasstrikesbatteritscities",
   "tatumtoserveasinterimwnbacommissioner",
   "russiasaysitstruckthreecargoshipsnearukrainesodesa",
-  "dubairulersaysheapprovedrecord110billionbudgetfor20272029",
-  "hondataps49yearoldmahitoshikamaasnextceonikkeiasiareports",
   "keydevelopmentsintheoilsectorin2026",
+  "hondataps49yearoldmahitoshikamaasnextceonikkeiasiareports",
   "morethan20chineseworkersinjuredinblastatserbiandefencefacilityembassysaysworldnews",
   "indiascricketboardtightensmediainteractionrulesreportssay",
   "internationalpresssurprisedbyvietnamsdefenseproductioncapabilities",
@@ -1289,6 +1288,7 @@
   "wallstreetfearsdeeperwashoutisneededforstocksrebound",
   "techturbulenceissettofuelmorevolatilityspikesin2027",
   "australiaswidowmakertradestingsbankshortsellersagain",
+  "fedskashkarisaysofficialswillworktobringdowninflation",
   "fermatgains10asbetsoncatastrophebondsdefymarketturmoil",
   "emergingmarketrallyhasroomtorunwallstreetbankssay",
   "wallstreetfearstheworstmaynotbeoverasfarmersreassesstheir2027budgets",
@@ -1299,13 +1299,13 @@
   "globaltradechasesaidemandwithsueztransitsnearingnormal",
   "russianowhassarmatmissilesystemoncombatdutyputinsays",
   "franklinmunicipalenhancedincomesmaq32026commentary",
-  "aiboomsbiggestleveragedetfbetendsincrashandreckoning",
   "somaliairlinesaircraftarriveinmogadishuaheadofrelaunch",
+  "aiboomsbiggestleveragedetfbetendsincrashandreckoning",
   "indias814billioncomebackfacesatestbeyondaiin2027",
   "aibustthreatgetsxisattentionaschinafacesoffagainstus",
   "tankerhitinhormuzhad19indiansailorsaboardministrysays",
-  "samsungeyes226millioninvestmentinrebellionsyonhapsays",
   "toplinks1314bettingagainstbessenttrumpsoilmaninvenezuelamurderouseggproductionamplendlease",
+  "watchbookmarkednewsstoriesonourreadinglist",
   "costtobuildanaturalgasfiredpowerplantsurges66bnefsays",
   "mostaustralianhomesgounsoldatauctionforfifthweekinrow",
   "stocksslideasfedraisesratesandaiworriesdeepensweeklymarketrecap",
@@ -1313,9 +1313,9 @@
   "pepsicosboardconsideringoustingceolaguartawsjreports",
   "whattowatchforascarneyheadstog20",
   "vancetellsfortune100ceosthattrumpwontheargumentonimmigration",
-  "canadaindianegotiatetradeagreementasnarendramodivisitsottawa",
   "nomoren1395dollargainsasnairacrashestolowestratesincejan2026",
   "n50kcashfgbegins2ndbatchpaymentreleasesussdcodestocheckonopaymoniepointothers",
+  "bojtankanpreviewthreethingstowatchbeforefridaysexpectedhiketo15",
   "mondayopenindicativeforexprices14december2026",
   "investingliveamericasfxnewswrap11decitsawrapfedtalkshikesasoilslides6",
   "nasdaqreboundsbutusstocksfallfortheweek",
@@ -1326,6 +1326,7 @@
   "nasdaqleadstheusstockreboundaskeysupportholds",
   "openaiintroducesgpt63astra",
   "fedswallersayshesupported25bpsinsteadof50bpsbecausedotplotwasappropriatelyhawkish",
+  "oracleearningsarethemostimportanteventnextweekasthemarketfocusesondatacentercapex",
   "ussenateadvancesfundingbilltoavertgovernmentshutdown",
   "europeanstockscloseloweracrosstheboardasthedaxleadstheweeklydeclines",
   "nasdaqleadsstockreboundasyieldsfallandcrudeslidesdespitehawkishfedtalk",
@@ -1339,6 +1340,9 @@
   "whata100winratehidona5000nasdaqproptradingaccount",
   "aproptradechallengerwitha25winratebeataperfectnasdaqtradingrecordhowdidithappen",
   "turnaroundfridayintheworksusfuturesstageastrongcomebackaheadofthewallstreetopen",
+  "samsungeyes226millioninvestmentinrebellionsyonhapsays",
+  "aiweeklynvidiasbruisingweekencryptionwarningsinthespotlight",
+  "canadaindianegotiatetradeagreementasnarendramodivisitsottawa",
   "aproptraderlost3723buyingthenasdaqwouldyoubuyagain17minuteslater",
   "three5000proptradingaccountsmademoneywhichisclosesttopassingphase1",
   "serbiatightenssecurityasdeathtollfromblastsrisesto14",
@@ -1761,10 +1765,6 @@
   "russiasgazpromserbiaextendgassupplycontractthroughjanuary2027",
   "oilpricesfallamidsupplyconcernsandstrongerdollar",
   "watchwarshcalmsmarketsafterhawkishdotsmarketsanalysis",
-  "pictetwealthbullishonjapanbondsforfirsttimeinadecade",
-  "trumpsaysuswillextendtradetrucewithchinaworldnews",
-  "chippingawayatdollardominance",
-  "stocksfallasfedbetsaijittersrattletradingmarketswrap",
-  "koreatriggerskospisidecarasstocksdive4nikkeisinks3atasiaopen"
+  "pictetwealthbullishonjapanbondsforfirsttimeinadecade"
  ]
 }
