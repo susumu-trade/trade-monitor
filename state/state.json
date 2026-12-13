@@ -1246,7 +1246,7 @@
     "previous": "-0.3%"
    }
   ],
-  "cache_at": "2026-12-13T17:34:15.376766+09:00",
+  "cache_at": "2026-12-13T17:46:19.547166+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -1266,19 +1266,18 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "yemenshouthisclaimattacksonjeddahportsaudioilpipeline",
   "commentaryisraelsshakeupjunkbondjittersandhigherforlongerfedthefinancialweekinfivecharts",
+  "yemenshouthisclaimattacksonjeddahportsaudioilpipeline",
   "tatumtoserveasinterimwnbacommissioner",
   "catalanseparatistpuigdemontreturnsfromexilevowstoreviveindependencedrive",
   "uaecrudeoutputnearsrecordfollowingopecexitsourcessay",
   "chinaboostsgoldreservesthegrowingroleofcentralbanks",
   "netflixsreportedworldcupdeallatesttestofsportsloveaffairwithstreaming",
   "mortgageratesforecastanalystsmakebiggest2027upwardrevisionin3years",
-  "iransgasgapiscuttingpowertoitsownoilcompanyandstateofficeswhileitscrudesitsunsoldhowlongcanitlast",
   "internationalpresssurprisedbyvietnamsdefenseproductioncapabilities",
+  "iransgasgapiscuttingpowertoitsownoilcompanyandstateofficeswhileitscrudesitsunsoldhowlongcanitlast",
   "blastsatserbianexplosivesplantkill11injuremorethan1700",
   "ukatomicenergyauthorityhitbycyberincident",
-  "closingtheweekoilpricesplungeoniranpeacehopeswtiandbrentlosemorethan7fortheweek",
   "intermilandefenderbissecksuffersminorinjuriesinroadaccidentreport",
   "silverpricetodaydec122026spotat4375anounce",
   "benjaminrapanyaneazerbaijanandafricahavesignificantpotentialformutuallybeneficialcooperationinterview",
@@ -1290,11 +1289,11 @@
   "indias814billioncomebackfacesatestbeyondaiin2027",
   "watchnasdaqceopushesforglobalefforttofightfraud",
   "nvidias952billionrallyfadesasmarketsturn",
-  "watchg20summitinmiamigovtshutdownavertedlutnicktotestify",
   "chartingtheglobaleconomyfedsignalsmoreratehikesin2027",
   "trumpsignstemporaryspendingbilltoavertgovernmentshutdown",
   "watchthecompaniespoisedtostandoutin2027",
   "blackrockpictetseeeuropeanstockstrailinginairevival",
+  "watchg20summitinmiamigovtshutdownavertedlutnicktotestify",
   "franklinlimitedmaturitymunicipalsmaq32026commentary",
   "thebitcoinfaithfularelosingtheirreligionandcashingout",
   "trumpbetsblockadewillmakeiranbucklebutalliesskeptical",
@@ -1309,6 +1308,7 @@
   "pmcarneyannouncesconclusionofcanadaindiatradenegotiations",
   "canadaindianegotiatetradeagreementasnarendramodivisitsottawa",
   "tdsurveyrevealschangesincanadianholidayspendinghabits",
+  "putinsetouttocaptureukrainenowhestryingtodestroyit",
   "peruendsinformalminerspermitwithoneyeargraceperiod",
   "theunmaybedefangedbytrumpandputin",
   "nomoren1395dollarappreciatesagainasnairacrashesaheadof2027election",
@@ -1337,6 +1337,7 @@
   "aproptraderlost3723buyingthenasdaqwouldyoubuyagain17minuteslater",
   "three5000proptradingaccountsmademoneywhichisclosesttopassingphase1",
   "howhaveinterestrateexpectationschangedafterthisweeksevents",
+  "closingtheweekoilpricesplungeoniranpeacehopeswtiandbrentlosemorethan7fortheweek",
   "anthropicsipopopgoesintoreverseassharesfallbelow83",
   "bosshuangneverreallyleftreportsaysalicehuangstayeddeeplyinvolvedinmegaspeed",
   "modieyesmajortradedealsinglobaltripasustalksdragon",
@@ -1764,7 +1765,6 @@
   "chinareaffirmspledgestocutinterestratesmaintainfiscaldeficit",
   "fedhikesagainwhattwomore2027increasesmeanfortraders",
   "brentoilrisesastankerattacksoutweighoversupplyconcerns",
-  "southkoreanstockstumbleover4asaiconcernsfedtighteningfearsweigh",
-  "nzfactorieskeepgrowingpmieasesto541butnewordersandjobspointhigher"
+  "southkoreanstockstumbleover4asaiconcernsfedtighteningfearsweigh"
  ]
 }
