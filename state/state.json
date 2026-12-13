@@ -1246,7 +1246,7 @@
     "previous": "-0.3%"
    }
   ],
-  "cache_at": "2026-12-14T05:55:04.500756+09:00",
+  "cache_at": "2026-12-14T06:03:07.708193+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -1266,18 +1266,18 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "blastsatserbianexplosivesplantkill11injuremorethan1700",
   "serbiatightenssecurityasdeathtollfromblastsrisesto14",
+  "blastsatserbianexplosivesplantkill11injuremorethan1700",
   "debtclimatechangeaiandwarnewdriversofchangeintheglobaleconomy",
+  "goldpriceoutlook2027cancentralbankdemandfuelanotherrally",
   "gassupplycuttoiranslargestshoppingmallamidshortages",
   "ukrainescounteroffensivesbluntrussiangainsasstrikesbatteritscities",
-  "goldpriceoutlook2027cancentralbankdemandfuelanotherrally",
   "tatumtoserveasinterimwnbacommissioner",
   "aiweeklynvidiasbruisingweekencryptionwarningsinthespotlight",
   "russiasaysitstruckthreecargoshipsnearukrainesodesa",
   "keydevelopmentsintheoilsectorin2026",
-  "morethan20chineseworkersinjuredinblastatserbiandefencefacilityembassysaysworldnews",
   "indiascricketboardtightensmediainteractionrulesreportssay",
+  "morethan20chineseworkersinjuredinblastatserbiandefencefacilityembassysaysworldnews",
   "dubairulersaysheapprovedrecord110billionbudgetfor20272029",
   "internationalpresssurprisedbyvietnamsdefenseproductioncapabilities",
   "deathtollfromserbianblastsrisesto13governmentseekscause",
@@ -1289,8 +1289,9 @@
   "ecbboebojratehikestocompleteg7sweepinfinaleof2026",
   "wallstreetfearsdeeperwashoutisneededforstocksrebound",
   "techturbulenceissettofuelmorevolatilityspikesin2027",
-  "fermatgains10asbetsoncatastrophebondsdefymarketturmoil",
+  "australiaswidowmakertradestingsbankshortsellersagain",
   "emergingmarketrallyhasroomtorunwallstreetbankssay",
+  "fermatgains10asbetsoncatastrophebondsdefymarketturmoil",
   "houthiattacksthreatenmbssgrandambitionsforsaudiarabia",
   "europesturbulentweekinpowermarketsisawarningforwinter",
   "globaltradechasesaidemandwithsueztransitsnearingnormal",
@@ -1304,15 +1305,14 @@
   "samsungeyes226millioninvestmentinrebellionsyonhapsays",
   "russiahassarmatmissilesystemoncombatdutyputinsays",
   "toplinks1314bettingagainstbessenttrumpsoilmaninvenezuelamurderouseggproductionamplendlease",
-  "wisetechswhitesaysplaninplacebuthesnotretiringsoon",
   "costtobuildanaturalgasfiredpowerplantsurges66bnefsays",
   "mostaustralianhomesgounsoldatauctionforfifthweekinrow",
   "stocksslideasfedraisesratesandaiworriesdeepensweeklymarketrecap",
   "europespowerspikeweekisawinterwarninganditsfactoriesarealreadypaying",
   "pepsicosboardconsideringoustingceolaguartawsjreports",
   "europeanleaderswillchampionukraineattheg20summitbloomberg",
+  "whattowatchforascarneyheadstog20",
   "vancetellsfortune100ceosthattrumpwontheargumentonimmigration",
-  "prettyoutrageoustaxpayersfederationreacttogovernmentfundingforstellantisplant",
   "canadaindianegotiatetradeagreementasnarendramodivisitsottawa",
   "nomoren1395dollargainsasnairacrashestolowestratesincejan2026",
   "n50kcashfgbegins2ndbatchpaymentreleasesussdcodestocheckonopaymoniepointothers",
@@ -1341,6 +1341,8 @@
   "aproptraderlost3723buyingthenasdaqwouldyoubuyagain17minuteslater",
   "three5000proptradingaccountsmademoneywhichisclosesttopassingphase1",
   "howhaveinterestrateexpectationschangedafterthisweeksevents",
+  "prettyoutrageoustaxpayersfederationreacttogovernmentfundingforstellantisplant",
+  "wisetechswhitesaysplaninplacebuthesnotretiringsoon",
   "peruendsinformalminerspermitwithoneyeargraceperiod",
   "serbiaseekscauseofblastsatexplosivesplantresidentssiftrubble",
   "catalanseparatistpuigdemontreturnsfromexilevowstoreviveindependencedrive",
@@ -1763,8 +1765,6 @@
   "whatsmovingglobalmarketsandhowdofuturesrespond",
   "luckyeighttraderleavesacallingcardinratesmarket",
   "pharmacistwhostartedon3amonthisnowbillionaireinindia",
-  "howtrumpswarissqueezingiranseconomy",
-  "sheinsindiacomebackthroughrelianceisofftoaslowstartbloombergreports",
-  "russiangovernmentsaysitisconsideringportinfrastructureexpansiontohandlemorefuelimports"
+  "howtrumpswarissqueezingiranseconomy"
  ]
 }
