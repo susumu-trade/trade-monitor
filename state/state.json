@@ -588,7 +588,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-20T17:59:16.395095+09:00",
+  "cache_at": "2026-12-20T18:11:20.422897+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -608,20 +608,18 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "yemenshouthisthreatensaudiportsafterrasisaoperation",
   "howrecordoceanheatupendedlifeatseain2026",
+  "yemenshouthisthreatensaudiportsafterrasisaoperation",
   "exclusiveussenatewillprobehowtrumptookustowariniranseniorlawmakersays",
-  "oilpricespost5percentweeklygainasiranescalateshormuzattacks",
   "hundredsarrestedascostoflivingprotestsdisruptshoppingacrossfrance",
-  "armydiversjoinindiacoalminerescuescanthopeofsurvivorsaweekonasianews",
+  "oilpricespost5percentweeklygainasiranescalateshormuzattacks",
   "usimposesnewsanctionstargetingiranianoiltrade",
-  "ieasaysmemberswillreleaseabout71millionbarrelsfromemergencystocksbyendfebruary2027",
+  "orbusneichgets740milliontakeprivatebidwithanipopricesting",
   "whatrbibulletinfinminseconomicreviewtellusabouttheratedecisionthisweek",
-  "indiacoalmineblastdeathtollrisesto18survivorsunlikely",
   "indiansbritonsandmorewhichnationalitiesarebuyingthemostpropertyindubai",
   "jpmorganandbankofamericatochipinon412millionnewyorkfactoryfinancing",
-  "oilclimbsbackabove90asiranescalatestankerattacksandchallengesusblockadebrentcrudesettledat9001fridaygaining62fortheweeka",
   "copsarrest662afterriotseruptinfranceasprotestersareblastedwithteargasampwatercannonsinviolentclashes",
+  "oilclimbsbackabove90asiranescalatestankerattacksandchallengesusblockadebrentcrudesettledat9001fridaygaining62fortheweeka",
   "natofighterjetsscrambledtoshootdowndroneinromaniaasputinaccusedofrecklessnewescalationovershipblitz",
   "hongkongsipoboomlosessteamwith600dealsinwaiting",
   "biweeklyinvestmentinsightsalookbackandalookahead",
@@ -642,17 +640,16 @@
   "chartingtheglobaleconomyecbbojraiseinterestrate",
   "conflicttoclimatechangeforafricasmostvulnerable",
   "trumps50tariffthreatonhangsovercanadaautosectorasdeadlinenears",
+  "luigimangionesentencedto35yearsinprison",
   "vancouverssoccerclubisplayingitsbiggestmatchandfightingforsurvival",
   "houthisgetweaponpartsviadjiboutionusmilitarysdoorstep",
   "anoralhistoryofindias1991reformschinasweathermodificationebolaadvancesandlarkinsaubade",
   "usdriversarestayingawayfrompremiumgasduetohighprices",
   "thecasefor05yearmuniladders",
-  "usstocksreboundassingaporestockslagweeklymarketrecap",
   "saskatchewanpotashproducersnamedinusantitrustlawsuit",
   "abitmorejingleintheirpocketsgaspricesplungebelow1acrosscalgary",
   "ascanadaworksonindustrialcarbonpricingitcandrawlessonsfromothermarkets",
   "usedcybertrucksnowsellforfarmorethantheirownerspaid",
-  "luigimangionesentencedto35yearsinprison",
   "demandforsportsassetsblewpastexpectationsin2026",
   "ilskyrefineryinsouthernrussiamaybeonfirenasadatashow",
   "overnighttradingbigforetfs",
@@ -665,6 +662,7 @@
   "therearenotguaranteesintheeconomypmcarneydefendsstellantisbailout",
   "askingrentsarefallingacrosscanadabuttenantsarepayingmorehereswhy",
   "zaluzhnymayruninukrainespresidentialelectionbloombergsays",
+  "howpredictionmarketproptradingworksandwhattowatchfor",
   "thistraderpassedapropfirmchallengeandlostthefundedaccountwithintwoweekswhatwentwrong",
   "investingliveamericasmarketnewswrapstockscontinuethecomebackusdclimbs",
   "usstocksextendtherallynasdaqleadsthewayasbuyingbroadens",
@@ -689,8 +687,11 @@
   "nasdaqfuturesjumped37isittoolatetobuykeylevelsforproptradersdaytraderstoday",
   "howhaveinterestrateexpectationschangedafterthisweeksevents",
   "ecbpolicymakerskeepanotherratehikeonthetableasinflationconcernspersistbutdatawillhavethefinalsay",
+  "ieasaysmemberswillreleaseabout71millionbarrelsfromemergencystocksbyendfebruary2027",
+  "armydiversjoinindiacoalminerescuescanthopeofsurvivorsaweekonasianews",
   "zcashupgradesitsquantumdefencesbutmacroheadwindspersistwhatsnext",
-  "orbusneichgets740milliontakeprivatebidwithanipopricesting",
+  "indiacoalmineblastdeathtollrisesto18survivorsunlikely",
+  "usstocksreboundassingaporestockslagweeklymarketrecap",
   "chinacancelspremiereearlyscreeningsofdunepartthreeoverreporteddalailamalink",
   "anthropicsharesreachnewhighasvaluationtops2trillion",
   "merzispilingdebtontoworldslastbigtopratedsovereign",
@@ -1106,7 +1107,6 @@
   "whatarethemaineventsfortoday",
   "atleasteighttankershitin24hoursasbrentclimbsto89abarrel",
   "congressoverridesepsteinvetoinmajorgoprebufftotrump",
-  "willgaspricesgoupafteriranstankerattacksoiljumped3butthepumpaverageisstillfalling",
-  "iranhitsrecordeightoiltankersinthestraitofhormuzaspartofnewphaseofmanagement"
+  "willgaspricesgoupafteriranstankerattacksoiljumped3butthepumpaverageisstillfalling"
  ]
 }
