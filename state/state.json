@@ -588,7 +588,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-21T04:59:52.255305+09:00",
+  "cache_at": "2026-12-21T05:07:55.632272+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -608,20 +608,20 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "twokilledinvehicleexplosionneariranscapital",
-  "whatoilmarketsgotwrongtwiceabouthormuzin2026",
   "alphabetpays362millionineutaxoutsideirelanddespite100billionineuropeansales",
+  "whatoilmarketsgotwrongtwiceabouthormuzin2026",
+  "chinatapsmorecopperconcentratefromrussiaevenastotalimportsfall",
   "howrecordoceanheatupendedlifeatseain2026",
   "twooiltankerstargetedbydronesatiraqsbasraportssourcessay",
   "dronestarget2tankersatiraqsbasraportsukmtoreportsvesselstrucksouthofalfaw",
   "yemenshouthishitsaudigascompanywithdrone",
   "iranissuesthreatovershiptoshipoiltransfersinstraitofhormuzescalation",
   "twooiltankerstargetedbydronesatiraqsbasraportssaysources",
-  "chinatapsmorecopperconcentratefromrussiaevenastotalimportsfall",
+  "oilslidesasmiddleeastuncertaintykeepsmarketsonedge",
+  "openaifacesharsherdemandsfromlendersftreports",
   "dojtriedquestioningcommerceofficialonnvidiachipsmugglingreuterssays",
   "taiwantoinvestigatecompaniesnamedinnewustechblacklistasianews",
   "melrosetakeover88bnbidapolloandcvccirclebeforethe6january2027deadline",
-  "openaifacesharsherdemandsfromlendersftreports",
   "saudiledcoalitionsayshouthidronehitjeddahgascompany",
   "trumpsayshewantsgroupprobingallegedchinainterferencetoworklongerworldnews",
   "whatrbibulletinfinminseconomicreviewtellusabouttheratedecisionthisweek",
@@ -645,7 +645,6 @@
   "wallstreetschinastockbetsgoawryafter20marketrout",
   "watchtreasuryneedsbetterleadershiplutnickneedstogosaysrepivey",
   "fedtolookbeyondmoderationinpreferredinflationgauge",
-  "inanaidebtdelugehedgefundsgainmoreswaycreditweekly",
   "westernassetinflationlinkedopportunitiesampincomefundq32026commentary",
   "astrategistwhosoldallhisstocksseeswaningaicapexdrivinga30crashbeforetheendof2027",
   "top20uscryptostockssetforanalmost45mediandropin2026",
@@ -656,6 +655,7 @@
   "pmcarneyinsistscanadianssupportc39pointstobyelectionvictories",
   "askingrentsarefallingacrosscanadabuttenantsarepayingmorehereswhy",
   "usedcybertruckpricesup21astheonlynewonecosts114990",
+  "zaluzhnymaintainscontactwithwitkoffbloomberg",
   "uscryptostocksface448mediandeclinein2026asbitcoinsectorweakens",
   "your50000fundedtradingaccountmaybesmallerthanyouthink",
   "canaprofitabletraderstillfailapropfirmchallengetrytheseeighttrades",
@@ -682,7 +682,8 @@
   "investingliveeuropeannewswrapbojuedadisappointshawksecbpolicymakerskeep2027hikeonthetable",
   "metatrader5mt5explainedfeaturessetupfirsttrade",
   "nasdaqfuturesjumped37isittoolatetobuykeylevelsforproptradersdaytraderstoday",
-  "oilslidesasmiddleeastuncertaintykeepsmarketsonedge",
+  "twokilledinvehicleexplosionneariranscapital",
+  "inanaidebtdelugehedgefundsgainmoreswaycreditweekly",
   "twooiltankersstruckbydroneatiraqsbasraportssaysources",
   "zaluzhnymayruninukrainespresidentialelectionbloombergsays",
   "ukrainesaysithitoilrefineryinsouthernrussiaskrasnodarregion",
@@ -1106,7 +1107,6 @@
   "commentaryeuropespowerneighboursmayfacecostlyfallingoutin2027",
   "microsoft365facesthirddisruptioninamonth",
   "malaysiasnovemberexportsjump754yearoveryearreutersreports",
-  "sembcorpsignspowersupplydealwithmicronannounces25bprojectmoneynews",
-  "uspendinghomesaleshitrecordlowforthirdconsecutivemonth"
+  "sembcorpsignspowersupplydealwithmicronannounces25bprojectmoneynews"
  ]
 }
