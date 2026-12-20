@@ -9,7 +9,7 @@
   "天然ガス": "2026-06-27T03:18:22.376498+09:00"
  },
  "cal": {
-  "last_digest": "2026-12-20",
+  "last_digest": "2026-12-21",
   "sent": [
    "USD|President Trump Speaks|2026-06-17T09:30:00-04:00",
    "USD|Federal Funds Rate|2026-06-17T14:00:00-04:00",
@@ -588,7 +588,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-21T06:48:34.640677+09:00",
+  "cache_at": "2026-12-21T07:00:38.836262+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -619,14 +619,15 @@
   "iranissuesthreatovershiptoshipoiltransfersinstraitofhormuzescalation",
   "twooiltankerstargetedbydronesatiraqsbasraportssaysources",
   "saudicoalitionreportsattackonjeddahgassitesupplyimpactunconfirmed",
+  "alphabetpays362mlnineutaxoutsideirelanddespite100blnineuropeansales",
   "oilslidesasmiddleeastuncertaintykeepsmarketsonedge",
   "fedratedecision27january2027previewwillthefedhikeagain",
+  "morningrecapdecember212026",
   "policearresthundredsasantigovernmentprotestseruptacrossfranceamidchristmasrush",
-  "dojtriedquestioningcommerceofficialonnvidiachipsmugglingreuterssays",
-  "frenchpolicedetainteensoverplotagainstmelenchonsfarleftpartylemondereports",
   "twooiltankersstruckbydroneatiraqsbasraportssaysources",
-  "alphabetpays362mlnineutaxoutsideirelanddespite100blnineuropeansales",
+  "frenchpolicedetainteensoverplotagainstmelenchonsfarleftpartylemondereports",
   "openaifacesharsherdemandsfromlendersftreports",
+  "dojtriedquestioningcommerceofficialonnvidiachipsmugglingreuterssays",
   "taiwantoinvestigatecompaniesnamedinnewustechblacklistasianews",
   "melrosetakeover88bnbidapolloandcvccirclebeforethe6january2027deadline",
   "trumpsayshewantsgroupprobingallegedchinainterferencetoworklongerworldnews",
@@ -645,21 +646,22 @@
   "chastenedstockwatchersseesrockypathtoeventualgainsin2027",
   "watchtreasuryneedsbetterleadershiplutnickneedstogosaysrepivey",
   "israelgiveshamasthreemonthstodisarmorfaceaction",
+  "watchpimcoseesstrongoutlookforbondsin2027",
   "ussenateconfirmsnewwallstreetregulatorscfpbdirector",
   "watchwhatwelearnedaboutaiin2026",
   "dunesdaymoviedoubleheaderliftshollywoodtorecordweekend",
   "watchusemployersrethinkspousalhealthbenefits",
   "hongkongsipoboomlosessteamwith600dealsinwaiting",
   "japanlaysgroundworkforrevivalofitstinyoptionsmarket",
-  "wallstreetschinastockbetsgoawryafter20marketrout",
   "westernassetinflationlinkedopportunitiesampincomefundq32026commentary",
+  "wallstreetschinastockbetsgoawryafter20marketrout",
   "astrategistwhosoldallhisstocksseeswaningaicapexdrivinga30crashbeforetheendof2027",
   "top20uscryptostockssetforanalmost45mediandropin2026",
   "lmpcapitalandincomefundincq32026commentary",
   "brentcruderises040to9002asmurbangainsmorethan4",
   "diamondhillsecuritizedtotalreturnfundq32026commentary",
-  "spacexaimsagainfordoublecatchonstarshiprocketlaunch",
   "europeancommissionproposesscrappingwintergasstoragetargetspoliticoreports",
+  "spacexaimsagainfordoublecatchonstarshiprocketlaunch",
   "pmcarneyinsistscanadianssupportc39pointstobyelectionvictories",
   "askingrentsarefallingacrosscanadabuttenantsarepayingmorehereswhy",
   "usedcybertruckpricesup21astheonlynewonecosts114990",
@@ -689,6 +691,7 @@
   "investingliveeuropeannewswrapbojuedadisappointshawksecbpolicymakerskeep2027hikeonthetable",
   "metatrader5mt5explainedfeaturessetupfirsttrade",
   "nasdaqfuturesjumped37isittoolatetobuykeylevelsforproptradersdaytraderstoday",
+  "museumsassociationcanreviewartinrisleyfirminsolvencyforindigenousitems",
   "silverpricetodaydec212026spotnear427aspceweekopens",
   "heatingoilislatestwardrivensqueezeonamericanbudgets",
   "uscryptostocksface448mediandeclinein2026asbitcoinsectorweakens",
@@ -700,7 +703,6 @@
   "zaluzhnymayruninukrainespresidentialelectionbloombergsays",
   "ukrainesaysithitoilrefineryinsouthernrussiaskrasnodarregion",
   "mediaatleastonepersonkilledandfourinjuredduringprotestsinbeirut",
-  "watchpimcoseesstrongoutlookforbondsin2027",
   "angloorderedtoshutchileminefor10daysafternewspill",
   "natofighterjetsscrambledtoshootdowndroneinromaniaasputinaccusedofrecklessnewescalationovershipblitz",
   "usstocksreboundassingaporestockslagweeklymarketrecap",
@@ -810,7 +812,6 @@
   "cantheuschallengerussiasnucleardominanceincentralasia",
   "vietnamsvietjettotakedeliveryof14newairbusboeingaircraftover2weeksasianews",
   "niketofreezehiringcutbackontravelinefforttooffsetweaksales",
-  "museumsassociationcanreviewartinrisleyfirminsolvencyforindigenousitems",
   "theyearoflivingdangerously",
   "onceshunnedchinesebrandsbecomeprizedtenantsatshanghaisluxurymallslifestylenews",
   "germanmakeupfirmbetsonwalmarttocrackusbeautymarket",
@@ -1106,7 +1107,6 @@
   "oilheadsfor5weeklygainasmiddleeasttankerattacksrebootriskpremium",
   "severalchineserefinershavenotsigned2027crudeoilsupplycontractswithmiddleeastproducersaccordingtosourcescitedbyreuters",
   "rubiolaysgroundworktodeportsomalirefugeesfromus",
-  "trumpthreatenstopulltroopsfromsouthkoreaunlessseoulpaysmore",
-  "indiabondssinkfurtheronoilspikesupplyglut"
+  "trumpthreatenstopulltroopsfromsouthkoreaunlessseoulpaysmore"
  ]
 }
