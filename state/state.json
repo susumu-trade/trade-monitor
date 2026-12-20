@@ -588,7 +588,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-20T21:32:35.287005+09:00",
+  "cache_at": "2026-12-20T21:40:38.431038+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -608,17 +608,19 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
+  "policearresthundredsasantigovernmentprotestseruptacrossfranceamidchristmasrush",
   "howrecordoceanheatupendedlifeatseain2026",
-  "trumpadministrationmovestosendisraelnearly7billioninarmsofficialssay",
   "iranissuesthreatovershiptoshipoiltransfersinstraitofhormuzescalation",
   "coalitiontargetshouthiassetsatyemensrasisaport",
-  "taiwantoinvestigatecompaniesnamedinnewustechblacklistasianews",
+  "trumpadministrationmovestosendisraelnearly7billioninarmsofficialssay",
   "hundredsarrestedascostoflivingprotestsdisruptshoppingacrossfrance",
+  "ukrainesaysithitoilrefineryinsouthernrussiawhilethreeinjuredindroneattacksbyreuters",
   "adanigrouptargetsnearly24billionincapitalspendingforfy27cfosays",
   "whatrbibulletinfinminseconomicreviewtellusabouttheratedecisionthisweek",
-  "indiansbritonsandmorewhichnationalitiesarebuyingthemostpropertyindubai",
+  "orbusneichgets740milliontakeprivatebidwithanipopricesting",
   "cryptobotsampdeaddropsinsideputinsfrontlinedrugscrisisastroopsgethighonpillsorderedtotrenchesbyapp",
   "oilclimbsbackabove90asiranescalatestankerattacksandchallengesusblockadebrentcrudesettledat9001fridaygaining62fortheweeka",
+  "psychedvenuswilliamsoutmercilesslyfansreacttoserenawilliamspregnancyconfessiontosisterbeforeaustralianopen2017final",
   "copsarrest662afterriotseruptinfranceasprotestersareblastedwithteargasampwatercannonsinviolentclashes",
   "natofighterjetsscrambledtoshootdowndroneinromaniaasputinaccusedofrecklessnewescalationovershipblitz",
   "japanlaysgroundworkforrevivalofitstinyoptionsmarket",
@@ -633,6 +635,7 @@
   "iraqluresexxonchevronwithoilrichesasopecrelationssour",
   "watchhowstrugglingcitiesbecomeinvestableagain",
   "aibreatherorbusta45trilliondebateloomsovermarket",
+  "watchgenslerseesofficedemandreturningin2027",
   "teslascybertruckhasapowerfulnewmodecollectible",
   "top20uscryptostockssetforanalmost45mediandropin2026",
   "brentcruderises040to9002asmurbangainsmorethan4",
@@ -641,7 +644,6 @@
   "diamondhillsecuritizedtotalreturnfundq32026commentary",
   "ilskyrefineryinsouthernrussiamaybeonfirenasadatashow",
   "overnighttradingbigforetfs",
-  "usdriversarestayingawayfrompremiumgasduetohighprices",
   "europeancommissionproposesscrappingwintergasstoragetargetspoliticoreports",
   "mersviruscasesconfirmedchina",
   "zaluzhnyipreparestoreturntoukrainianpoliticsbloombergrevealshisplans",
@@ -649,6 +651,7 @@
   "newtothestreetshow785premierestonightonbloombergtelevisionwithroadzenthemetalscompanytrexacquisitioncorpandsyncmeon",
   "russiawarnsofnatowar",
   "zaluzhnymayruninukrainespresidentialelectionbloombergsays",
+  "uscryptostocksface448mediandeclinein2026asbitcoinsectorweakens",
   "howpredictionmarketproptradingworksandwhattowatchfor",
   "thistraderpassedapropfirmchallengeandlostthefundedaccountwithintwoweekswhatwentwrong",
   "investingliveamericasmarketnewswrapstockscontinuethecomebackusdclimbs",
@@ -674,8 +677,9 @@
   "nasdaqfuturesjumped37isittoolatetobuykeylevelsforproptradersdaytraderstoday",
   "howhaveinterestrateexpectationschangedafterthisweeksevents",
   "ecbpolicymakerskeepanotherratehikeonthetableasinflationconcernspersistbutdatawillhavethefinalsay",
-  "ukrainesaysithitoilrefineryinsouthernrussiawhilethreeinjuredindroneattacksbyreuters",
-  "orbusneichgets740milliontakeprivatebidwithanipopricesting",
+  "indiansbritonsandmorewhichnationalitiesarebuyingthemostpropertyindubai",
+  "usdriversarestayingawayfrompremiumgasduetohighprices",
+  "taiwantoinvestigatecompaniesnamedinnewustechblacklistasianews",
   "amazonovertakeswalmartinrevenue",
   "threepeoplesurviveusstrikeonsuspecteddrugsmugglingboat",
   "usstocksreboundassingaporestockslagweeklymarketrecap",
@@ -722,7 +726,6 @@
   "netanyahucallsfortopplingofeisenkotsgovernmentastelavivprotestsagainturnviolent",
   "keyfactscsgcutsoutlookwinsnearly160mlatvianorderquakedisruptssupply",
   "keyfactsdccagreesshellacquisitionvanguardreports576blackrockfilesrule83",
-  "policearresthundredsasantigovernmentprotestseruptacrossfranceamidchristmasrush",
   "yemenshouthissaytheyhitpowerstationsinsaudiarabiasjazanregion",
   "romanianpresidentblamesrussiafordronestrikesonshipsintheblacksea",
   "witnessvideocaptureshugefireballinsuspectedgasblastinnigeria",
@@ -832,7 +835,6 @@
   "watchhavetrustdontfreakoutshalett",
   "watchconsumersentimentrisesto10monthhightopsforecast",
   "heresalistofgulfenergyinfrastructuredamagediniranwar",
-  "watchgenslerseesofficedemandreturningin2027",
   "oilsteadiesaftertwodayjumpasiranstepsupgulfattacks",
   "watchbythewayheadlinesyoumayhavemissed",
   "saudioilsupplyhitsmorethanthreedecadelowafterhouthiattacksieasays",
@@ -1105,8 +1107,6 @@
   "stockssurgenasdaqjumpsabout4astechpowersrally",
   "goldremainsstuckinatightrangeastheverythingsupportingpricesalsocapstheupside",
   "huaweitargetsover2millionaichipsin2027butmemoryshortagethreatensgoalsourcessay",
-  "braceforafloodofoilassoonashormuzreopensenergynewstopheadlinescommentariesfeaturesampevents",
-  "sampp500soars32andthedowjumpsmorethan1000pointsafteraistockskeeprallying",
-  "watchmicronslidesdespiterecordearningsaschipstocksstagehistoricrallyclosingbell"
+  "braceforafloodofoilassoonashormuzreopensenergynewstopheadlinescommentariesfeaturesampevents"
  ]
 }
