@@ -605,7 +605,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-23T11:05:05.645061+09:00",
+  "cache_at": "2026-12-23T11:17:52.028800+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -625,6 +625,10 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
+  "hormuzoilflowslookweakbutgulfexportsareholdingupgoldmansachsdatashows",
+  "intels20billionchinaaichipopeningcomeswiththreelocksonit",
+  "pbocsetsusdcnymidpointtodayat67081vsestimateat67071",
+  "bojratehikeswontstopat175saysdaiwamarchnextthen2",
   "dollarlooksmorethan4tooexpensiveagainsttheeuroandpoundmufgmodelshows",
   "pbocisexpectedtosettheusdcnyreferencerateat67071reutersestimate",
   "goldcouldturnmonthsbeforethefeddoestdsecuritiespathto5000in2027",
@@ -1120,10 +1124,6 @@
   "reutersnairasparallelmarketratefacespressureaheadofjanuaryelections",
   "activistpallisersayshiroseelectricsharesundervaluedproposes124billionbuyback",
   "oilpricesstableascautionremainsovermiddleeastbackdrop",
-  "bradjacobsckxsaidtonear15billionprivateplacement",
-  "slumpinchinatechtriggersrecordoptionstradinginhongkong",
-  "watchblackboxceoexpectsstrongerfiscal2028",
-  "watchussenatepassesaichipcontrolsaimedatchina",
-  "emergingmarketsdisappointedinvestorsin2026couldthesecountriesoutperformin2027"
+  "bradjacobsckxsaidtonear15billionprivateplacement"
  ]
 }
