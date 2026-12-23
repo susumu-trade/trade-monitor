@@ -608,7 +608,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-24T05:04:27.743993+09:00",
+  "cache_at": "2026-12-24T05:12:33.771662+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -628,16 +628,16 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
+  "exclusivechinaweighsbroaderrareearthexportcurbsinshowdownoveruschipbillsourcessay",
   "indiansharesinchhigherasoilretreatspursreversalofintradaylosses",
-  "toyotaandnissanintalksonenginecooperationsourcesays",
   "venezuelareformtracker",
   "iranwarupendsieasoilmarketoutlookasglobalsupplyanddemandtocontractin2026",
   "goldpricefallsasusratehikebetspersistdespitesoftinflationdata",
   "sampp500nasdaqendloweronchipexportcurbsnvidiadowngrade",
-  "usiranwartriggersprofoundshiftinenergymarketsieachieftellsft",
+  "toyotaandnissanintalksonenginecooperationsourcesays",
   "oilpricesedgeloweraftertrumprulesoutimmediateiranattack",
+  "usiranwartriggersprofoundshiftinenergymarketsieachieftellsft",
   "chinaweighsbroaderrareearthexportcurbsinshowdownoveruschipbillsourcessay",
-  "exclusivechinaweighsbroaderrareearthexportcurbsinshowdownoveruschipbillsourcessay",
   "oilpricesupmorethan3onescalatingmiddleeastattacks",
   "tsxsdailywinningstreakendsasinflationworriesmount",
   "wallstreetloweronaiworriesmiddleeastattackspushupoilprices",
@@ -663,8 +663,8 @@
   "reuterschineseindianrefinersseekloosertermsin2027gulfoilcontracts",
   "japanrecoveryof35trillionyentofundbudget",
   "malaysianamesanewfinanceministerwithmarketsalreadyonedge",
-  "oilfallsastrumprulesoutimmediateactiononiran",
   "goldpricetoday23december2026xauusdanduspce",
+  "oilfallsastrumprulesoutimmediateactiononiran",
   "japanplanscurbsonoverseasaccesstodatacentrecomputingpowerasianews",
   "morningrecapdecember232026",
   "newuschipbillthreatenstowidentechwarpaintosuppliersalliesworldnews",
@@ -718,14 +718,14 @@
   "treasuriessteadyastradersawaitreleaseofpceinflationdata",
   "russiangasolinepriceriseslowsonrepairstosomerefineries",
   "usnewhomesalesslumptoslowestpaceinfouryears",
-  "insurersantalucíaissaidintalkstobuyelliottsmedvida",
   "goldholdslossasrallyincrudeoilrevivesinflationrisks",
   "watchwhatchinaisdoingtosaveitsstockmarket",
+  "insurersantalucíaissaidintalkstobuyelliottsmedvida",
   "privatelenderscrankuptheheatonstrickensoftwarefirms",
-  "excentralbankchiefwillbecomeserbiaspremierreportsays",
   "abudhabisirhtoinvest125billioninessarenergybusiness",
   "watchlouisvuittonfacessalesdropinchina",
   "trumpsaysnoimmediateplantohitiranafterisraeltalks",
+  "thaistartupsipodefiesworstlistingslumpin24years",
   "anthropicsnasdaqinclusionroutworsensasaitradegetshit",
   "watchhowyoungerwealthisreshapingprivatejettravel",
   "chinasscrappyaiindustryrewiresforaworldwithoutnvidiachips",
@@ -741,6 +741,8 @@
   "canadatodeport1030ghanaiansreleasestop10countrieson2026removallist",
   "thereasonsbehindiransenergycrisishavebeenrevealedwiththeconflictwiththeusexacerbatingtheproblem",
   "canadatodeport50kpeopleghanaintopmostaffectedcountries",
+  "crudeoilsettlesdown362sellersregaintheupperhandbelowthe100",
+  "atlantafedgdpnowestimateforq4growthfallssharplyto08from15",
   "bankofcanadadeliberationslesseconomicslackandinflationriskspromptedratehiketo275",
   "deutschebanks2027outlookgetreadyforayearofnarrativecontagion",
   "ustreasurysells24billionof5",
@@ -764,6 +766,7 @@
   "spainq3gdprevisedhigheraseconomycontinuestooutpacetheeuroarea",
   "oilchartofthedaywticrudegetsachristmasliftbutcanbuyersmakeitstick",
   "germanimportpriceseaseinnovemberbutunderlyingpricepressuresremainsticky",
+  "excentralbankchiefwillbecomeserbiaspremierreportsays",
   "fxoptionexpiriesfor23december10amnewyorkcut",
   "silverchartofthedayabreakbelow40couldspelltroubleforgoldtoo",
   "bankshikeoilpriceforecastsonprolongedgulfdisruptions",
@@ -778,7 +781,6 @@
   "iransaysattackthatkillediraniansiniraqwillnotgounanswered",
   "aluminumpriceslumpstonearly15monthlowassurpluslooms",
   "coppersteadiesabove12000assupplyconcernsoffersupport",
-  "thaistartupsipodefiesworstlistingslumpin24years",
   "indonesianindustrygroupsseekreviewofexportverificationfeesasianews",
   "uspceinflationisthefinaldatahurdlebeforemarketscallitayear",
   "sp500futuresanalysistodaysellersarelosingmomentumbutcanbuyersregaincontrol",
@@ -1125,8 +1127,6 @@
   "oilsearlygainsfadeasshippingrisksmeetsurplusfears",
   "atamptstockcarrierjvselectsastassatellitepartner",
   "gqgsaidtooffload1billionofadaniflagshipshares",
-  "theyearoflivingdangerously",
-  "eurofindssmallreliefaheadofthisweeksusinflationprint",
-  "sp500futurestradeideastodayhowonesmallchangecutmyplannedriskby47"
+  "theyearoflivingdangerously"
  ]
 }
