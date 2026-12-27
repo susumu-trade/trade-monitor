@@ -499,7 +499,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-28T02:15:48.046410+09:00",
+  "cache_at": "2026-12-28T02:27:51.554522+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -519,25 +519,27 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
+  "uswarshipspottedoffcubaasfearsofmilitarystrikemount",
   "mostgulfmarketsfallastankerattackssaudihouthihostilitiesandiranrisksweigh",
-  "israellauncheswaveofstrikesoneasternlebanonafterkillinghezbollahmilitarycommander",
   "goldheadsforitsworstyearsince2013whatdrovethe2026drop",
   "skhynixstartshbm4echipproductionassamsungrivalryintensifies",
   "howtheiranwaroilandgassupplyshockcompareswithpastdisruptions",
+  "iranprioritisesmilitaryspendingaswarsqueezesfinancesbyreuters",
+  "israellauncheswaveofstrikesoneasternlebanonafterkillinghezbollahmilitarycommander",
   "threenflplayersweardifferentjerseysforlaramsshowdownwithseattleseahawksonchristmasday",
   "whathappensifiranclosesthestraitofhormuz",
-  "chinasindustrialprofitgrowthslowsto3monthlowinnovemberasdemandstaysweak",
-  "uswarshipspottedoffcubaasfearsofmilitarystrikemount",
   "aipoweredhackhitsover50chinesepaymentfirmscaixinreportsdigitalnews",
   "xeroxandkodakdrawretailtradersbettingonananalogcomebackreutersreports",
   "twowomenkilledinriyadhbyshrapnelfrominterceptedhouthimissile",
+  "chinasindustrialprofitgrowthslowsto3monthlowinnovemberasdemandstaysweak",
   "lmecutsaluminiumbackwardationcapon24december2026",
-  "chinaslabgrowndiamondboomfadingdemandsqueezeglobalindustry",
   "jadegassignsbindingagreementforredlakedevelopmentprogramme",
   "canrussiacontinuethewaruntil2030",
-  "indianriceexportpricessteadytradingslowsaheadofholiday",
+  "4killedinnepalhelicoptercrashasianews",
   "bayers725billionroundupsettlementfacesappealsreutersreports",
+  "chinaslabgrowndiamondboomfadingdemandsqueezeglobalindustry",
   "skhynixsayshbm4eproductionhasbegunwithashippingasterisk",
+  "indianriceexportpricessteadytradingslowsaheadofholiday",
   "chinacompletesitsustradebarrierinvestigations",
   "biweeklyinvestmentinsightsalookbackandalookahead",
   "tankerswithrussiangastoarriveineulasttimebeforeban",
@@ -558,7 +560,6 @@
   "chinapaymentaccountshitinchristmasevecyberattackscaixin",
   "watchfoodanddiningtrendstowatchin2027",
   "watchchatgptsmemoryfeatureraisesprivacyconcerns",
-  "iscanadasboxingdaylosingmomentumandconsumers",
   "hackersusingaihitaccountslinkedtoover50chinesepaymentfirmscaixinreports",
   "goldpriceforecast2027a32rallywouldstillleavegoldbelowitsrecord",
   "bitcoinpricepredictionfor2027sixforecastscompared",
@@ -585,6 +586,7 @@
   "threethingseveryproptradershouldreviewbeforestartinganewtradingyear",
   "fxoptionexpiriesfor24december10amnewyorkcut",
   "connectingthedotswhybitcoincantkeepupwiththerallyintechstocks",
+  "iscanadasboxingdaylosingmomentumandconsumers",
   "japanssmfgplanstobuyindiasyesbanksourcessay",
   "ukrainestrikesrussiausingonlydomesticmissilesforfirsttimezelenskiysays",
   "aipoweredhackhitsover50chinesepaymentfirmscaixinreports",
@@ -1016,8 +1018,6 @@
   "lordabbettintermediatetaxfreefundq32026commentarylisax",
   "fidelitynotblackrockistheoutlierinbitcoinslatestetfoutflows",
   "watchxplrinfrastructuresoarsskhynixdownstockmovers",
-  "uschinaagreetoextendtradetruceforsixmonthsdespitechiptensions",
-  "silverpricetodaydec232026spotnear41aspcedatalooms",
-  "afghanforcescarryoutstrikesinpakistanministrysaysasianews"
+  "uschinaagreetoextendtradetruceforsixmonthsdespitechiptensions"
  ]
 }
