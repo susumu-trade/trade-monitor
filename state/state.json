@@ -9,7 +9,7 @@
   "天然ガス": "2026-06-27T03:18:22.376498+09:00"
  },
  "cal": {
-  "last_digest": "2026-12-29",
+  "last_digest": "2026-12-30",
   "sent": [
    "USD|President Trump Speaks|2026-06-17T09:30:00-04:00",
    "USD|Federal Funds Rate|2026-06-17T14:00:00-04:00",
@@ -508,7 +508,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2026-12-30T06:59:13.793295+09:00",
+  "cache_at": "2026-12-30T07:07:22.942294+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -528,7 +528,7 @@
   "NASDAQ100:sell": "2026-06-25T22:31:49.189931+09:00"
  },
  "news_seen2": [
-  "sampp500nasdaqendlowerasaiworriesrisingyieldsstircaution",
+  "equitiesendlowerasaiworriesrisingyieldsstircaution",
   "oilpricesdipdespitegulftankerattacks",
   "oilpricessteadythoughhormuztankerattacksrevivesupplyconcerns",
   "ftse100endsflatasenergygainsoffsetdefensivelossesinthintrading",
@@ -547,6 +547,7 @@
   "chinesechipdesigneralkaidsemiendsup94inhongkongdebutkunlunfalls16",
   "commentaryfedwinswarofindependencebutbrickbatskeepcoming",
   "exclusivechinascoopsupussoybeansnears25milliontonpurchasetarget",
+  "googlesayshackerstolecodeoftwogeminiaimodelsindatabreach",
   "globalfinancialmarketsin2027whatliesaheadforthedollargoldandinterestrates",
   "oilpricessurgeashormuzattacksrenewsupplyconcerns",
   "bankshikeoilpriceforecastsonprolongedgulfdisruptions",
@@ -555,7 +556,6 @@
   "oilpricesriseasstraitofhormuzattacksfuelsupplyconcerns",
   "putinphonescubanpresidenttoexpresssolidarityoverillegalusstrike",
   "oilpricessteadyashormuztankerattacksraisesupplyfears",
-  "equitiesendlowerasaiworriesrisingyieldsstircautionbyreuters",
   "oilpricesriseaftershipattacksusirantalksdeadlock",
   "usstrategicpetroleumreserveat2557mbarrels1982low",
   "oilpricesriseforafifthdayonsupplyconcernsamidchokepointthreats",
@@ -565,7 +565,6 @@
   "oilpricesdrop4afterqatarbessentraisehopesofausirandeal",
   "kazakhstansoiloutputplummetsafterdroneattacksforcedexportingterminalclosuresourcessay",
   "petronaschemicalsplanforplasticsrecyclingplantstallsdocumentsshowmalaysianews",
-  "oilpricesriseashormuztankerattacksrevivesupplyconcern",
   "goldisnolongerasafehavenforecastasof29122026",
   "oilpricessettlelowershakingoffusstrikeoncuba",
   "trumpcallscubadirectthreattousafterorderingovernightstrikesonhavana",
@@ -576,8 +575,8 @@
   "yemenshouthisreachstrategicislandatmouthofvitalshippinglane",
   "oiltouchestwoweekhighafterdroneattackonuaenuclearpowerplant",
   "goldedgeshigherasinvestorsawaitfedminutes",
-  "rupeemaydeepenslidewithyearenddollarbidsoilpricesinfocus",
   "goldticksupasdollarrallypauses",
+  "fromartemisiiandtheeclipsetowinterolympicglory12uplifting2026storiesprovingitwasntalldoomampgloom",
   "iransetsconditionsforustalks",
   "stockstowatchtodaydec29750croreindefenceandinfraorderssudeeppharmameeshoinfocus",
   "seekerdailybriefseptember172026",
@@ -609,7 +608,6 @@
   "hongkongsmtrseeks22billionindebutpandabondoffering",
   "koreasworldbeatingstockrallyturnsintoaicautionarytale",
   "silverpriceforecast2027couldsilverrebound23",
-  "siemensenergyceoseesdatacenterboomlastingonpowerneeds",
   "howtheiranwarisdisruptingglobaloilandgassupply",
   "oilampgasdealmakingheatsupwith20billionofassetsinplay",
   "braceforafloodofoilassoonashormuzreopensenergynewstopheadlinescommentariesfeaturesampevents",
@@ -627,10 +625,9 @@
   "fortressownedpoundstretcherstartsinsolvencyprocessinuk",
   "vankemullsplantorestructure19billionofonshorebonds",
   "indonesiatotake60ofthebenefitsfromminesinnewrule",
-  "watchblizzardshitthepacificnorthwestnoreastereasesintheeast",
-  "keytatatrustgetsregulatornodtoappointmembersbyjan15",
   "chineseaicompanionappbarredbyapplescores1billionvalue",
   "iranwarerodesexxonchevronprofitsevenasoilpricessoar",
+  "siemensenergyceoseesdatacenterboomlastingonpowerneeds",
   "goldrisesonweakerdollarastraderslookpastcubastrikes",
   "firsteagleglobalequityetfq32026commentaryfege",
   "wallstreetlosinggroundasdeclinesinbigtechandtravelstocksweighonmarket",
@@ -646,6 +643,10 @@
   "indiaboostsdutyfreesugarimportsafterglobalpricesslump",
   "vankeweighs19billiondebtrestructuringasshareshitrecordlownikkeireports",
   "usnaturalgasfuturessink133aswinterlookslesswintry",
+  "privateoilinventorysurveyshowshugeheadlinebuildvsdrawexpected",
+  "trumpweighsreturntomajorirancombatbutoilslipsbelow90",
+  "fedminutespreviewthreethingstowatchasmarketsbetonajanuaryratehike",
+  "investingliveamericasfxnewswrap29decitsawrapusstocksslipasthe10yearyieldextendsabove5goldandbitcointumble",
   "gbpusdmoveslowerandtestsakeyfloorabreakbelow127028opensthedoortothedownside",
   "oilfallsforthefourthdayasaconfoundingyearwindsdown",
   "goldbreaksbelowanotherkeyfloorasthedollarandyieldsmovehigher",
@@ -667,10 +668,16 @@
   "oneethwhalemaybecuttinglossesasanotherswapsbitcoinformore",
   "whypredictingtheeconomyandpredictingthestockmarketaretwodifferentthings",
   "howtofindyournicheasaproptrader",
+  "watchblizzardshitthepacificnorthwestnoreastereasesintheeast",
   "amysterybuyerput42millionintogoldtokensinthreedays",
   "connectingthedotswhyweaktreasuryauctionscouldbecomeaproblemforwallstreet",
   "oiledgesuponhormuzattacksasusemergencycrudefallstolowestonrecord",
   "goldchartofthedaygoingnowhereat3600butsellersstillhavetheupperhand",
+  "sampp500nasdaqendlowerasaiworriesrisingyieldsstircaution",
+  "equitiesendlowerasaiworriesrisingyieldsstircautionbyreuters",
+  "oilpricesriseashormuztankerattacksrevivesupplyconcern",
+  "rupeemaydeepenslidewithyearenddollarbidsoilpricesinfocus",
+  "keytatatrustgetsregulatornodtoappointmembersbyjan15",
   "worldstocksunderpressuredollargainsafterusstrikeoncuba",
   "usstrikeoncubatestschinassupportraisestaiwanquestions",
   "swedentodeepenstegraanalysisbeforestatesupportdecision",
@@ -684,7 +691,6 @@
   "wellsfargocallscommoditypullbacka2027buyingopportunityassupplyriskslinger",
   "sampptsxcompositeindexedgesslightlyhigherasusmarketsloseground",
   "japansaistockhuntgoessmallthepricetagshelp",
-  "googlesayshackerstolecodeoftwogeminiaimodelsindatabreach",
   "trumpsremarksraiseconcernsintaiwanoveruspolicyshift",
   "exclusiveiranboostsarmsandcashtoiraqimilitiaallyfacinggovernmentpressure",
   "antgroupfoundedaifirmrobbyantraises840millioninfundinground",
@@ -849,7 +855,6 @@
   "southkoreamountsallouteffortstofixerrorsinhomegrownaiservice",
   "asiarefinersintalkstobolsteroilsupplydealsas2027looms",
   "asianrefinersseekescapeclausesin2027middleeastoilsupplycontracts",
-  "fromartemisiiandtheeclipsetowinterolympicglory12uplifting2026storiesprovingitwasntalldoomampgloom",
   "standardcharteredhitbysecondonlinebankingoutagethismonthacrossasiaafrica",
   "indiasyesbankrisesasjapanssmfgaimstoincreasestake",
   "taiwangrayzonecrisiscouldtriggercascadingeconomicshocksnikkeipanel",
@@ -1022,11 +1027,6 @@
   "chinacompletesustradebarrierprobesholdsbackfindings",
   "israelmilitarydeniesstrikesthatcausedlargefirenearbeirut",
   "mostgulfmarketsfallastankerattackssaudihouthihostilitiesandiranrisksweigh",
-  "iraqappointsnewmilitarycommandersamidrisingtensionswithiranbackedmilitia",
-  "iranbudget2027defensespendinghits129aswarstrainsfinances",
-  "stocksfalteronchipworriesusattackoncubaliftsdollar",
-  "usstockscloseearlyonchristmasevebutnotwithoutafewgiftsforthebulls",
-  "usstocksclosehigherasthesantaclausrallygetsofftoapositivestart",
-  "usaskediranfordirecttalkssayssenioriranianofficial"
+  "iraqappointsnewmilitarycommandersamidrisingtensionswithiranbackedmilitia"
  ]
 }
