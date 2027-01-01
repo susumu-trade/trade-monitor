@@ -509,7 +509,7 @@
     "previous": ""
    }
   ],
-  "cache_at": "2027-01-01T12:04:56.735492+09:00",
+  "cache_at": "2027-01-01T12:13:01.758307+09:00",
   "sent_actual": []
  },
  "signal_cd": {
@@ -531,8 +531,8 @@
  "news_seen2": [
   "oilpricesseeneasingin2027assupplysettogrow",
   "oilsurges7astrumpweighsresumingiranstrikes",
-  "iranwarupendsieasoilmarketoutlookasglobalsupplyanddemandtocontractin2026",
   "oiltopgaineramongcommoditiesin2026preciousmetalstakeabeating",
+  "tradersexpectthreefedratehikesbyjuneasinflationrisksrise",
   "europeansharesend2026withfourthstraightannualgain",
   "marketsin2026bombsbondsandbots",
   "indianrupeefallsforninthyearasoiloutflowstestrbidefences",
@@ -549,6 +549,7 @@
   "trumpsignslegislationtobanchinesecarsthroughatleast2042",
   "cambodiadetainsnorthkoreanon12billioncryptocurrencyfraudcharges",
   "chinasyuanpoisedforbestyearsince2020asexportsfxinflowsfuelgains",
+  "iranwarupendsieasoilmarketoutlookasglobalsupplyanddemandtocontractin2026",
   "oilpricesriseforafifthdayonsupplyconcernsamidchokepointthreats",
   "editorschoicemypredictionsforasiain2027",
   "oilpricesriseaftershipattacksusirantalksdeadlock",
@@ -607,11 +608,12 @@
   "ukstocksgainfrenchsharesslideinreducedeuropeantrading",
   "wheatsetforfirstannualgainsince2022onwardisruptions",
   "usbondsdropasoiljumpsonreporttrumpmaystrikeiranagain",
+  "watchaidanivesseesmarketsmispricingtechopportunities",
   "indianstockssettobreakdecadelongstreakofannualgains",
   "nissanweighsequityraiseaswallofdebtloomslendersbalk",
   "westafricanstocksseencoolingin2027after19yearrecord",
-  "theuseconomyenters2027onsolidfootingbutwithnewrisks",
   "chilevowstoraiseconcernswithusovertrumpscoppertariffs",
+  "theuseconomyenters2027onsolidfootingbutwithnewrisks",
   "turbulentyearforeuropeanstockshingedoniranwarandai",
   "chineseholdingsofoverseasdebtclimb7tonewalltimehigh",
   "europeisimportinglngatrecordlevelstoeasesupplyconcerns",
@@ -620,13 +622,11 @@
   "europeangastoendturbulentyearwithwarrisksstilldominant",
   "bestof2026topchartoftheweekposts",
   "insighthowthegreatgascrisisof2030willplayout",
-  "copperspikesafterusannouncestariffsonimportsofthemetal",
   "iranwarerodesexxonchevronprofitsevenasoilpricessoar",
   "etherpriceon31december2026ethup5down45in2026",
   "nigeriain1mineconomicbusinessandfinancialmarketheadlines311226",
   "indiasnifty50isrunningoutoftimetosaveits10yearwinningstreak",
   "wallstreetendsyearonamajordownnote",
-  "watchaidanivesseesmarketsmispricingtechopportunities",
   "watchbigtakewhatsdrivingusconsumerresilience",
   "southkoreabuysrecorddollarsinthirdquarteraswonsurges",
   "healthcarecostsareatanunsustainableratehealthequityceowarns",
@@ -648,6 +648,7 @@
   "burnhamsascentandfaragesmillionstheukyearinnumbers",
   "malawitospend90milliononcornimportsfromzambia",
   "alibabaand5otherchinesestocksreadytorallyin2027",
+  "fxdailysnapshot",
   "usinitialjoblessclaimsmutedat188000inchristmasweek",
   "usstockmarketoutlookforq1andfullyear2027marketreviewno359",
   "bloombergbitcoinnear47500asweakusdemandcloudsrecovery",
@@ -682,6 +683,8 @@
   "howdooiltradersmakemoneyiftheydontbetonpricethreewaystoprofit",
   "indexfundsmaysoonbuy7billionofgoldandsilverwhypricesmightnotfollow",
   "12of16fedhikingcyclesledtorecessionthreecluestowhether2027willtoo",
+  "oilupover5onreportusisweighingnewiranstrikes",
+  "copperspikesafterusannouncestariffsonimportsofthemetal",
   "oilandcopperjumpastrumpimposestariffsusstockspullback",
   "missilestargetingsaudioilrefineriesshotdownsourcessay",
   "trumphitsrefinedcopperimportswith15tariff",
@@ -1025,9 +1028,6 @@
   "treasuriesfallasattackoncubafuelsfiscalinflationfears",
   "aluminumfallsinmetalsselloffasusstrikesoncubaweigh",
   "fedmayhavetopushratesaboveneutralfidelitystimmersays",
-  "pbocsetsusdcnyreferenceratefortodayat66998vsestimateat66802",
-  "10stocksmakeupathirdoftheusmarketdotheirprofitsjustifyit",
-  "pbocisexpectedtosettheusdcnyreferencerateat66802reutersestimate",
-  "theussayscubasweaponsareadeadlythreathereiswhatcubahas"
+  "pbocsetsusdcnyreferenceratefortodayat66998vsestimateat66802"
  ]
 }
